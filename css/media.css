@@ -1,0 +1,290 @@
+@media (max-width:1400px) {
+    .about_us {
+        height: 367px;
+    }
+    .about_img{
+        width: 600px;
+        height: 362px;
+    }
+
+    .catalog_img {
+        width: 530px;
+        height: 362px;
+    }
+}
+
+@media (max-width:1200px) {
+    .about_us {
+        align-items: center;
+        max-width: 992px;
+    }
+    .about_header {
+        padding-top: 15px;
+        justify-content: center;
+    }
+    .about_title {
+        font-size: 30px;
+    }
+
+    .catalog {
+        margin: 100px auto;
+        max-width: 992px;
+    }
+
+    .catalog_header{
+        padding-top: 15px;
+        justify-content: center;
+    }
+    .catalog_title {
+        font-size: 30px;
+    }
+    .catalog_img{
+        width: 525px;
+        height: 355px;
+    }
+    .catalog_right{
+        padding-right: 10px;
+    }
+
+}
+
+@media (max-width:992px) {
+    .title {
+        max-width: 768px;
+        text-align: center;
+    }
+    .about_us {
+        align-items: center;
+        flex-direction: column;
+        max-width: 768px;
+    }
+    .about_header {
+        padding-top: 15px;
+        justify-content: center;
+    }
+
+    .catalog {
+        padding-top: 150px;
+        margin: 200px auto;
+        align-items: center;
+        flex-direction: column-reverse;
+        max-width: 768px;
+    }
+
+    .catalog_header{
+        padding-top: 25px;
+        justify-content: center;
+    }
+    .catalog_btn {
+        max-width: 768px;
+        margin: 25px auto;
+    
+    }
+
+
+}
+
+@media (max-width:768px) {
+    .title {
+        max-width: 576px;
+        text-align: center;
+    }
+    .about_us {
+        align-items: center;
+        flex-direction: column;
+        max-width: 506px;
+    }
+    .about_header {
+        padding-top: 10px;
+        justify-content: center;
+    }
+
+    .catalog {
+        padding-top: 150px;
+        margin: 200px auto;
+        align-items: center;
+        flex-direction: column-reverse;
+        max-width: 576px;
+    }
+
+    .catalog_header{
+        padding-top: 25px;
+        justify-content: center;
+    }
+    .catalog_btn {
+        max-width: 576px;
+        margin: 25px auto;
+    
+    }
+
+    .nav {
+        border: 1px solid #242424;
+        width: 100%;
+        height: 64px;
+        padding: 20px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .list {
+        display: flex;
+        gap: 60px;
+    }
+
+    .about_img {
+        width: 520px ;
+        height: 351px;
+        background-repeat: no-repeat;
+    }
+
+    .footer {
+        border: 1px solid #242424;
+        width: 100%;
+        height: 172px;
+        background: #fbfbfb;
+        margin-top: 140px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .news_text {
+        font-weight: 300;
+        font-size: 15px;
+        line-height: 90%;
+        width: 182px;
+        color: #242424;
+    }
+
+    .contact_link {
+        font-weight: 300;
+        font-size: 15px;
+        line-height: 90%;
+        color: #242424;
+        margin-top: 20px;
+        list-style: disc;
+    }
+
+    .footer_contacts {
+        padding-right: 25px;
+    }
+
+    .media_icons {
+        padding-right: 10px;
+    }
+    .footer_news {
+        padding-left: 10px;
+    }
+}
+
+@media (max-width:576px) {
+    .nav {
+        border: 1px solid #242424;
+        width: 100%;
+        height: 64px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .list {
+        display: flex;
+        gap: 20px;
+    }
+    .logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .link,
+    .link_passive {
+        font-size: 17px;
+    }
+
+    .lang{
+        font-size: 17px;
+        border: 1px solid #000;
+        width: 23px;
+        height: 23px;
+    }
+
+    .main {
+        margin-right: 10px;
+    }
+
+    .about_us {
+        align-items: center;
+        flex-direction: column;
+        max-width: 370px;
+    }
+
+
+    .about_img {
+        width: 360px;
+        height: 250px;
+    }
+
+    .catalog {
+        max-width: 365px;
+    }
+
+    .catalog_img {
+        width: 360px;
+        height: 250px;
+    }
+
+    .news_title {
+        font-weight: 300;
+        font-size: 16px;
+    }
+
+    .news_text {
+        font-weight: 200;
+        font-size: 12px;
+        width: 80px;
+    }
+
+    .contact_title {
+        font-weight: 300;
+        font-size: 16px;
+    }
+
+    .contact_link {
+        font-weight: 200;
+        font-size: 12px;
+    }
+
+
+    .media_title {
+        font-weight: 300;
+        font-size: 16px;
+    }
+
+    .footer_news {
+        padding-left: 10px;
+        width: 135px;
+    }
+
+    .footer_media {
+        margin-top: 10px;
+        padding-right: 10px;
+    }
+
+    .media_icons img{
+        width: 18px;
+        height: 18px;
+    }
+
+    .media_icons {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .media_icons {
+        flex-direction: column;
+    }
+}
